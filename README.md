@@ -58,7 +58,7 @@ A modern, full-featured product management dashboard built with Next.js 14, Type
 
 1. **Clone the repository**
      ```bash
-   git clone <your-repository-url>
+   git clone <https://github.com/goodcoderCJ/Dummy-products>
    cd product-management
    ```
 
@@ -92,7 +92,7 @@ A modern, full-featured product management dashboard built with Next.js 14, Type
    npm run dev
    ```
 
-5. **Open your browser**
+
    
    Navigate to [http://localhost:3000](http://localhost:3000)
 
